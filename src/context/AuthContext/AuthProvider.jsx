@@ -1,9 +1,8 @@
 import { createUserWithEmailAndPassword, onAuthStateChanged, signInWithEmailAndPassword, signOut, updateProfile } from "firebase/auth";
 import { AuthContext } from "./AuthContext";
-import { auth } from "../../Firebase/firebase.config";
 import { useEffect, useState } from "react";
 import axios from "axios";
-// import axios from "axios";
+import { auth } from "../../firebase/firebase.config";
 
 const AuthProvider = ({children}) => { 
 
