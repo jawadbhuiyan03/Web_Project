@@ -2,9 +2,10 @@ import axios from "axios";
 import { useNavigate } from "react-router";
 import { useEffect } from "react";
 import useAuth from "./useAuth";
+// import useAuth from "./useAuth";
 
 const axiosSecure = axios.create({
-  baseURL: "https://local-chef-bazaar-server-inky.vercel.app",
+  baseURL: "http://localhost:5000",
 });
 
 const useAxiosSecure = () => {

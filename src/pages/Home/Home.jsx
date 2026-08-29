@@ -1,7 +1,7 @@
 import { useEffect } from "react";
 import Banner from "./Banner";
-// import DailyMeals from "./DailyMeals";
-// import CustomerReviews from "./CustomerReviews";
+import DailyMeals from "./DailyMeals";
+import CustomerReviews from "./CustomerReviews";
 import WhyChooseUs from "./WhyChooseUs";
 
 const Home = () => {
@@ -13,8 +13,8 @@ const Home = () => {
   return (
     <div>
       <Banner />
-      {/* <DailyMeals /> */}
-      {/* <CustomerReviews /> */}
+      <DailyMeals />
+      <CustomerReviews />
       <WhyChooseUs />
     </div>
   );

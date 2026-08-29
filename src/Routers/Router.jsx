@@ -1,7 +1,3 @@
-// import { createBrowserRouter } from "react-router";
-// import RootLayout from "../layouts/RootLayout";
-// import Login from "../pages/login/login";
-// import Register from "../pages/registration/registration";
 // import PrivateRoute from "./PrivateRoute";
 // import MealDetails from "../pages/mealsDetails/MealDetails";
 import Home from "../pages/Home/Home";
@@ -25,6 +21,11 @@ import { createBrowserRouter } from "react-router";
 import RootLayout from "../layout/RootLayout";
 import ErrorPage from "../pages/error/ErrorPage";
 import Meals from "../pages/meals/Meals";
+import PrivateRoute from "./PrivateRouter";
+import MealDetails from "../pages/mealsDetails/MealsDetails";
+import OrderPage from "../pages/order/OrderPage";
+import Payment from "../pages/payment/Payment";
+import PaymentSuccess from "../pages/payment/PaymentSuccess";
 
 export const router = createBrowserRouter([
    // ===== Main Layout =====
@@ -38,66 +39,66 @@ export const router = createBrowserRouter([
       { path: "/login", element: <Login /> },
       { path: "/register", element: <Register /> },
 
-    //   // Private Routes
-    //   {
-    //     path: "/meals/:id",
-    //     element: (
-    //       <PrivateRoute>
-    //         <MealDetails />
-    //       </PrivateRoute>
-    //     ),
-    //   },
-    //   {
-    //     path: "/order",
-    //     element: (
-    //       <PrivateRoute>
-    //         <OrderPage />
-    //       </PrivateRoute>
-    //     ),
-    //   },
-    //   {
-    //     path: "/payment",
-    //     element: (
-    //       <PrivateRoute>
-    //         <Payment />
-    //       </PrivateRoute>
-    //     ),
-    //   },
-    //   {
-    //     path: "/payment-success",
-    //     element: (
-    //       <PrivateRoute>
-    //         <PaymentSuccess />
-    //       </PrivateRoute>
-    //     ),
-    //   },
+      // Private Routes
+      {
+        path: "/meals/:id",
+        element: (
+          <PrivateRoute>
+            <MealDetails />
+          </PrivateRoute>
+        ),
+      },
+      {
+        path: "/order",
+        element: (
+          <PrivateRoute>
+            <OrderPage />
+          </PrivateRoute>
+        ),
+      },
+      {
+        path: "/payment",
+        element: (
+          <PrivateRoute>
+            <Payment />
+          </PrivateRoute>
+        ),
+      },
+      {
+        path: "/payment-success",
+        element: (
+          <PrivateRoute>
+            <PaymentSuccess />
+          </PrivateRoute>
+        ),
+      },
     ],
   },
 
   // ===== Dashboard Layout =====
-//   {
-//     path: "/dashboard",
-//     element: (
-//       <PrivateRoute>
-//         <DashboardLayout />
-//       </PrivateRoute>
-//     ),
-//     children: [
-//       // ---- User Routes ----
-//       { path: "/dashboard/my-profile", element: <MyProfile /> },
-//       { path: "/dashboard/my-orders", element: <MyOrders /> },
-//       { path: "/dashboard/my-reviews", element: <MyReviews /> },
-//       { path: "/dashboard/favorite-meals", element: <FavoriteMeals /> },  // ← এটা
+  // {
+  //   path: "/dashboard",
+  //   element: (
+  //     <PrivateRoute>
+  //       <DashboardLayout />
+  //     </PrivateRoute>
+  //   ),
+  //   children: [
+  //     // ---- User Routes ----
+  //     { path: "/dashboard/my-profile", element: <MyProfile /> },
+  //     { path: "/dashboard/my-orders", element: <MyOrders /> },
+  //     { path: "/dashboard/my-reviews", element: <MyReviews /> },
+  //     { path: "/dashboard/favorite-meals", element: <FavoriteMeals /> },  // ← এটা
 
-//       // ---- Chef Routes  ----
-//       { path: "/dashboard/create-meal", element: <CreateMeal /> },
-//       { path: "/dashboard/my-meals", element: <MyMeals /> },
-//       { path: "/dashboard/order-requests", element: <OrderRequests /> },
+  //     // ---- Chef Routes  ----
+  //     { path: "/dashboard/create-meal", element: <CreateMeal /> },
+  //     { path: "/dashboard/my-meals", element: <MyMeals /> },
+  //     { path: "/dashboard/order-requests", element: <OrderRequests /> },
 
-//       // ---- Admin Routes ----
-//       { path: "/dashboard/manage-users", element: <ManageUsers /> },
-//       { path: "/dashboard/manage-requests", element: <ManageRequests /> },
-//       { path: "/dashboard/statistics", element: <Statistics /> },
-//     ],
-//   },
+  //     // ---- Admin Routes ----
+  //     { path: "/dashboard/manage-users", element: <ManageUsers /> },
+  //     { path: "/dashboard/manage-requests", element: <ManageRequests /> },
+  //     { path: "/dashboard/statistics", element: <Statistics /> },
+  //   ],
+  // },
 ]);
