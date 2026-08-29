@@ -37,7 +37,7 @@ const Register = () => {
         status: "active",   // default status
       };
 
-      axios.post("http://localhost:5000//users", userInfo);
+      axios.post("http://localhost:5000/users", userInfo);
 
       toast.success("Registration successful! Welcome!");
       navigate("/");

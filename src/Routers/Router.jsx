@@ -2,7 +2,6 @@
 // import RootLayout from "../layouts/RootLayout";
 // import Login from "../pages/login/login";
 // import Register from "../pages/registration/registration";
-import Meals from "../pages/meals/Meals";
 // import PrivateRoute from "./PrivateRoute";
 // import MealDetails from "../pages/mealsDetails/MealDetails";
 import Home from "../pages/Home/Home";
@@ -25,6 +24,7 @@ import Register from "../pages/registration/Registration";
 import { createBrowserRouter } from "react-router";
 import RootLayout from "../layout/RootLayout";
 import ErrorPage from "../pages/error/ErrorPage";
+import Meals from "../pages/meals/Meals";
 
 export const router = createBrowserRouter([
    // ===== Main Layout =====
